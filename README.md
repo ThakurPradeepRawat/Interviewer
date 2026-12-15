@@ -154,7 +154,7 @@ requirements.txt
 ### Setup
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/ThakurPradeepRawat/Interviewer.git
 cd interview_assistant
 
 cp .env.example .env        # then set OPENAI_API_KEY
