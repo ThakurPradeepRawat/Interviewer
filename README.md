@@ -27,7 +27,6 @@ PostgreSQL and Redis.
 - [API reference](#api-reference)
 - [Load testing](#load-testing)
 - [Known limitations](#known-limitations)
-- [Roadmap](#roadmap)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -261,13 +260,6 @@ Stated explicitly rather than discovered in review:
   read-replica routing for Postgres — fine at demo scale, not at real
   production scale.
 
-## Roadmap
-
-- [ ] Alembic migrations
-- [ ] Auth (API keys or OAuth2) per interviewer/organization
-- [ ] Curated + versioned question bank with retrieval, instead of pure generation
-- [ ] Streaming responses (SSE) for question generation and evaluation feedback
-- [ ] Container-based code execution for untrusted submissions
 
 ## Contributing
 
